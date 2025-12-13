@@ -54,7 +54,7 @@ Backend & Cloud Services
   # Ui Screenshot
 ![Registration Screen](ui_image_of_chat_app/registration_page.png)
 
-![Setting](ui_image_of_chat_app/dark_ligh_toggle.png)
+![Setting](ui_image_of_chat_app/dark_light_toggle.png)
 
 ![Chat Screen – Dark Mode](ui_image_of_chat_app/dark_mode.png)
 
