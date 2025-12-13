@@ -50,4 +50,13 @@ Backend & Cloud Services
 - Firestore collections optimized for real-time reads
 
 - Stateless UI components with reactive updates
+
+  # Ui Screenshot
+![Registration Screen](ui_image_of_chat_app/registration_page.png)
+
+![Setting](ui_image_of_chat_app/dark_ligh_toggle.png)
+
+![Chat Screen – Dark Mode](ui_image_of_chat_app/dark_mode.png)
+
+![Chat Screen – Light Mode](ui_image_of_chat_app/chat_page.png)
   
